@@ -1,0 +1,13 @@
+{
+  "applinks": {
+    "details": [
+      {
+        "appIDs": ["X5UKLANYFG.com.leadvillian.setlist"],
+        "components": [
+          { "/": "/w/", "comment": "A shared workout" },
+          { "/": "/w", "comment": "A shared workout" }
+        ]
+      }
+    ]
+  }
+}
