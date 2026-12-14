@@ -3,10 +3,10 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>A workout on Setlist</title>
-<meta name="description" content="Setlist is a free workout timer with no ads and no account.">
-<meta property="og:title" content="A workout on Setlist">
-<meta property="og:description" content="Free workout timer. No ads, no account.">
+<title>A shared workout</title>
+<meta name="description" content="Workout Timer is a free workout timer with no ads and no account.">
+<meta property="og:title" content="A shared workout">
+<meta property="og:description" content="Workout Timer: Adventure Punks. Free, no ads, no account.">
 <meta property="og:image" content="https://setlist.adventurepunks.net/icon.png">
 <meta name="apple-itunes-app" content="app-id=6842282148">
 <style>
@@ -42,12 +42,12 @@
 </head>
 <body>
 <main>
-  <p class="from">A workout on Setlist</p>
+  <p class="from">A shared workout</p>
   <h1 id="name">Shared workout</h1>
   <div id="steps"></div>
-  <a class="get" href="https://apps.apple.com/app/id6842282148">Get Setlist on the App Store</a>
-  <a class="open" id="open" href="setlist://w/">Have Setlist? Open this workout</a>
-  <p class="about">Setlist is a free workout timer. No ads, no account.</p>
+  <a class="get" href="https://apps.apple.com/app/id6842282148">Get Workout Timer on the App Store</a>
+  <a class="open" id="open" href="setlist://w/">Have the app? Open this workout</a>
+  <p class="about">Workout Timer is free from Adventure Punks. No ads, no account.</p>
 </main>
 <script>
   // The workout is after the #, which the browser never sends to this
@@ -78,7 +78,7 @@
   if (w) {
     var name = String(w.n || "").trim() || "Shared workout";
     document.getElementById("name").textContent = name;
-    document.title = name + " on Setlist";
+    document.title = name + " · Workout Timer";
     document.getElementById("open").href = "setlist://w/#" + hash;
     var number = 0;
     w.i.slice(0, 100).forEach(function (s) {
@@ -92,7 +92,7 @@
       add(card, "div", "detail", detail);
     });
   } else {
-    document.getElementById("name").textContent = "Setlist";
+    document.getElementById("name").textContent = "Workout Timer";
     add(steps, "p", "detail", "This link doesn't have a workout in it. It may be cut off.");
     document.getElementById("open").style.display = "none";
   }
